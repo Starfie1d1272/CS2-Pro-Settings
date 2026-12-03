@@ -128,7 +128,7 @@ Per-source audits: `docs/source-audit/`. Only ordinary HTTP; no anti-bot bypass,
 
 ## Reproduce locally
 
-Requires Python 3.12 or newer for the current dependencies.
+Development and CI use Python 3.15 (see `.python-version`). The package supports Python 3.12 or newer.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate

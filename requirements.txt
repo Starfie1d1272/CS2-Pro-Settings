@@ -1,12 +1,12 @@
 # v2 runtime dependencies (canonical source: pyproject.toml).
 # This file is a compatibility entrypoint for pip users; it mirrors the
 # [project.dependencies] table exactly.
-pandas>=3.0.6
-numpy>=2.5.3
+pandas>=3.1.2
+numpy>=2.5.5
 matplotlib>=3.11.2
 requests>=2.34.2
 beautifulsoup4>=4.15.0
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 
 # dev
-pytest>=9.1.1
+pytest>=9.2.0

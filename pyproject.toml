@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=84.0.0"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,18 +8,18 @@ version = "2.0.0"
 description = "A reproducible multi-source longitudinal data pipeline for tracking how professional CS2 settings evolve over time."
 readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = [
-    "pandas>=3.0.6",
-    "numpy>=2.5.3",
+    "pandas>=3.1.2",
+    "numpy>=2.5.5",
     "matplotlib>=3.11.2",
     "requests>=2.34.2",
     "beautifulsoup4>=4.15.0",
-    "PyYAML>=6.0.3",
+    "PyYAML>=6.0.4",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=9.1.1"]
+dev = ["pytest>=9.2.0"]
 
 [project.scripts]
 cs2-pro-settings = "cs2_pro_settings.cli:main"
