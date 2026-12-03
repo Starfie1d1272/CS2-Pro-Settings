@@ -134,7 +134,7 @@ VRS Top 30（已接受的排名快照）
 
 ## 本地复现
 
-当前依赖要求 Python 3.12 或更新版本。
+开发和 CI 使用 Python 3.15，具体版本见 `.python-version`。软件包支持 Python 3.12 或更新版本。
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
