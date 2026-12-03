@@ -15,16 +15,16 @@ Instead of publishing another static settings table, the project tracks the curr
 ## Current snapshot
 
 <!-- CURRENT_SNAPSHOT:START -->
-**2026-11-28 · VRS Top 30 · 30 teams · 155 players** · `vrs-core-v2`
+**2026-11-29 · VRS Top 30 · 30 teams · 156 players** · `vrs-core-v2`
 
-- 152/155 players with usable settings (98.1%)
+- 153/156 players with usable settings (98.1%)
 - median eDPI 800
 - 400 + 800 DPI = 95.9%
-- 4:3 = 81.0%
-- 1280x960 = 69.9%
-- 1000 Hz = 67.3%
-- 4000 Hz+ = 15.6%
-- viewmodel_fov 68 = 86.7%
+- 4:3 = 81.1%
+- 1280x960 = 70.1%
+- 1000 Hz = 67.6%
+- 4000 Hz+ = 15.5%
+- viewmodel_fov 68 = 86.3%
 
 From the current snapshot, 800 eDPI, 4:3, 1280x960 and FOV 68 still form a remarkably stable picture of the pro-scene mainstream.
 
